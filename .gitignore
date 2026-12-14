@@ -1,0 +1,15 @@
+node_modules/
+frontend/dist/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+target/
+*.exe
+*.test
+.DS_Store
+Thumbs.db
+*.log
+verification/browser-profile/
+
+.ts-test-build/

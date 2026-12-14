@@ -1,0 +1,19 @@
+{
+  "rendered": "PASS",
+  "dashboard_synthetic_warning": "PASS",
+  "report_list_and_detail": "PASS",
+  "all_14_navigation_destinations": "PASS",
+  "report_create_edit_delete": "PASS",
+  "json_export_restore_roundtrip": "PASS",
+  "multilingual_classification": "PASS",
+  "duplicate_suggestion_and_separate_save": "PASS",
+  "work_order_to_verification": "PASS",
+  "verified_and_failed_resolution_paths": "PASS",
+  "mobile_viewport_capture": "PASS",
+  "screenshots": [
+    "dashboard.png",
+    "dashboard-workflows.png",
+    "mobile-reports.png"
+  ],
+  "runtime_errors": []
+}

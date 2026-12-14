@@ -1,0 +1,8 @@
+{
+  "notice": "Synthetic reference records only. These are not real public assets.",
+  "assets": [
+    {"id":"SAMPLE-AST-001","name":"Sample road segment","category":"Road","ward":"Sample Ward","condition":"Fair"},
+    {"id":"SAMPLE-AST-002","name":"Sample drainage channel","category":"Drainage","ward":"Sample Ward","condition":"Poor"},
+    {"id":"SAMPLE-AST-003","name":"Sample streetlight","category":"Streetlight","ward":"Sample Ward","condition":"Good"}
+  ]
+}

@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+echo "HEILOS InfraWeave setup"
+echo "1) Dependency-free browser app:"
+echo "   cd '$ROOT/frontend/public' && python3 -m http.server 8000"
+echo "   Open http://localhost:8000"
+echo "2) Optional React / TypeScript app (requires npm registry access):"
+echo "   cd '$ROOT/frontend' && npm install && npm run dev -- --open /react.html"
+echo "3) Python tools:"
+echo "   cd '$ROOT/python-engine' && python3 -m pip install -e ."
+echo "4) Go tools:"
+echo "   cd '$ROOT/go-tools' && go test ./... && go run ./cmd/civicgrid summary --input ../data/demo-workspace.json"
+echo "5) Rust tools (requires Rust stable toolchain):"
+echo "   cd '$ROOT/rust-engine' && cargo test && cargo run -- validate ../data/demo-workspace.json"

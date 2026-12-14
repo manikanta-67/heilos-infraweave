@@ -1,0 +1,40 @@
+{
+  "app": "HEILOS InfraWeave",
+  "schemaVersion": 1,
+  "createdAt": "2026-12-14T00:00:00Z",
+  "updatedAt": "2026-12-14T00:00:00Z",
+  "sourceLabel": "SYNTHETIC DEMONSTRATION DATA — not real citizen observations and not official government records",
+  "reports": [
+    {
+      "id": "DEMO-CGR-001", "title": "Pothole on the school approach road", "description": "A large pothole is present on the school approach road and affects footpath access.", "category": "Potholes", "severity": 5,
+      "impact": {"safety": 20, "health": 0, "accessibility": 6, "environment": 0}, "affectedPopulation": 350, "ward": "Demo Ward 01", "neighborhood": "Sample Central", "location": "Demonstration location A", "lat": 17.385, "lng": 78.4867, "assetId": "DEMO-AST-001", "departmentId": "DEMO-DPT-001", "status": "In Progress", "createdAt": "2026-12-02T09:00:00Z", "recurrenceCount": 2, "evidence": [], "maintenanceHistory": [{"at":"2026-12-04T09:00:00Z","note":"Synthetic demonstration work started."}], "resolutionDetails":"", "verificationNotes":""
+    },
+    {
+      "id": "DEMO-CGR-002", "title": "Blocked drainage channel after rainfall", "description": "Blocked drain causes waterlogging near the public footpath and school access.", "category": "Drainage problems", "severity": 4,
+      "impact": {"safety": 15, "health": 15, "accessibility": 5, "environment": 10}, "affectedPopulation": 850, "ward": "Demo Ward 01", "neighborhood": "Sample Central", "location": "Demonstration location B", "lat": 17.3855, "lng": 78.4871, "assetId": "DEMO-AST-002", "departmentId": "DEMO-DPT-002", "status": "Reported", "createdAt": "2026-11-28T10:30:00Z", "recurrenceCount": 4, "evidence": [], "maintenanceHistory": [], "resolutionDetails":"", "verificationNotes":""
+    },
+    {
+      "id": "DEMO-CGR-003", "title": "Streetlight not working on lane", "description": "A streetlight is not working and leaves the lane without lighting after sunset.", "category": "Broken streetlights", "severity": 3,
+      "impact": {"safety": 15, "health": 0, "accessibility": 3, "environment": 0}, "affectedPopulation": 220, "ward": "Demo Ward 02", "neighborhood": "Sample North", "location": "Demonstration location C", "lat": 17.3862, "lng": 78.4858, "assetId": "DEMO-AST-003", "departmentId": "DEMO-DPT-001", "status": "Awaiting Verification", "createdAt": "2026-11-01T08:15:00Z", "recurrenceCount": 0, "evidence": [], "maintenanceHistory": [{"at":"2026-11-10T08:15:00Z","note":"Synthetic demonstration work marked completed; verify repair."}], "resolutionDetails":"", "verificationNotes":""
+    },
+    {
+      "id": "DEMO-CGR-004", "title": "Garbage accumulation near public park", "description": "A waste pile is collecting near the public park entrance and needs removal.", "category": "Garbage accumulation", "severity": 2,
+      "impact": {"safety": 5, "health": 10, "accessibility": 0, "environment": 6}, "affectedPopulation": 100, "ward": "Demo Ward 02", "neighborhood": "Sample North", "location": "Demonstration location D", "lat": null, "lng": null, "assetId": "", "departmentId": "", "status": "Resolved", "createdAt": "2026-10-20T07:00:00Z", "resolvedAt": "2026-10-25T07:00:00Z", "recurrenceCount": 0, "evidence": [], "maintenanceHistory": [{"at":"2026-10-25T07:00:00Z","note":"Synthetic demonstration repair verified."}], "resolutionDetails":"Synthetic demonstration verification", "verificationNotes":"Synthetic demonstration verification"
+    }
+  ],
+  "assets": [
+    {"id":"DEMO-AST-001","name":"Sample approach road segment","category":"Road","ward":"Demo Ward 01","condition":"Poor","inspectionDate":"2026-11-18","location":"Demonstration location A","maintenanceHistory":[]},
+    {"id":"DEMO-AST-002","name":"Sample drainage channel","category":"Drainage","ward":"Demo Ward 01","condition":"Fair","inspectionDate":"2026-11-12","location":"Demonstration location B","maintenanceHistory":[]},
+    {"id":"DEMO-AST-003","name":"Sample lane streetlight","category":"Streetlight","ward":"Demo Ward 02","condition":"Poor","inspectionDate":"2026-11-09","location":"Demonstration location C","maintenanceHistory":[]}
+  ],
+  "departments": [
+    {"id":"DEMO-DPT-001","name":"Sample Roads & Lighting Team","responsibility":"Synthetic example team for road surface and streetlight maintenance."},
+    {"id":"DEMO-DPT-002","name":"Sample Drainage Team","responsibility":"Synthetic example team for drainage maintenance."}
+  ],
+  "workOrders": [
+    {"id":"DEMO-WO-001","reportId":"DEMO-CGR-001","departmentId":"DEMO-DPT-001","assignedTeam":"Sample Team A","targetDate":"2026-12-20","status":"In Progress","notes":[],"createdAt":"2026-12-04T09:00:00Z","updatedAt":"2026-12-04T09:00:00Z"},
+    {"id":"DEMO-WO-002","reportId":"DEMO-CGR-003","departmentId":"DEMO-DPT-001","assignedTeam":"Sample Team A","targetDate":"2026-11-12","status":"Completed","notes":[],"createdAt":"2026-11-08T09:00:00Z","updatedAt":"2026-11-10T09:00:00Z"}
+  ],
+  "settings": {"theme":"dark"},
+  "auditLog": []
+}

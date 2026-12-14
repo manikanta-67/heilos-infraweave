@@ -1,0 +1,79 @@
+== Frontend JavaScript + TypeScript engine tests ==
+
+> heilos-infraweave-frontend@1.0.0 test:core
+> npm run compile:core && node --test src/tests/*.test.mjs
+
+
+> heilos-infraweave-frontend@1.0.0 compile:core
+> tsc --target ES2022 --module ES2022 --moduleResolution Bundler --strict --outDir .ts-test-build --rootDir src src/domain/scoring.ts src/domain/classification.ts src/domain/duplicates.ts src/types/index.ts
+
+✔ classifies English pothole language (1.896609ms)
+✔ detects Telugu language (0.249811ms)
+✔ detects Hindi language (0.2084ms)
+✔ preserves ambiguous multi-category matches (0.257873ms)
+✔ matches cross-language scoring fixture deterministically (0.578319ms)
+✔ Haversine distance returns near zero for identical coordinates (0.192617ms)
+✔ duplicate engine suggests candidates but does not mutate observations (0.34946ms)
+✔ TypeScript engine matches the shared JSON scoring fixture (0.883714ms)
+✔ TypeScript classifier detects Telugu and ambiguous results (0.67274ms)
+✔ TypeScript geography handles identical points (0.675294ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 129.176142
+
+> heilos-infraweave-frontend@1.0.0 typecheck:core
+> tsc --noEmit --strict --target ES2022 --module ESNext --moduleResolution Bundler src/domain/scoring.ts src/domain/classification.ts src/domain/duplicates.ts src/types/index.ts src/services/storage.ts
+
+EXIT_CODE=0
+== Python analytics tests ==
+test_ambiguous (test_engine.ClassificationTests.test_ambiguous) ... ok
+test_english (test_engine.ClassificationTests.test_english) ... ok
+test_hindi (test_engine.ClassificationTests.test_hindi) ... ok
+test_telugu (test_engine.ClassificationTests.test_telugu) ... ok
+test_analytics_are_derived (test_engine.DataTests.test_analytics_are_derived) ... ok
+test_sla_analysis (test_engine.DataTests.test_sla_analysis) ... ok
+test_workspace_validation (test_engine.DataTests.test_workspace_validation) ... ok
+test_boundaries_and_injected_time (test_engine.ScoringTests.test_boundaries_and_injected_time) ... ok
+test_shared_fixture_parity (test_engine.ScoringTests.test_shared_fixture_parity) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.004s
+
+OK
+EXIT_CODE=0
+== Go tests ==
+?   	civicgrid.local/go-tools/cmd/civicgrid	[no test files]
+ok  	civicgrid.local/go-tools/internal/engine	(cached)
+EXIT_CODE=0
+== Rust tests ==
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.02s
+     Running unittests src/lib.rs (target/debug/build/civicgrid-engine/a37632e27d92cd2a/out/civicgrid_engine-a37632e27d92cd2a)
+
+running 6 tests
+test classifier::tests::preserves_ambiguous_results ... ok
+test geography::tests::identical_points_have_zero_distance ... ok
+test scoring::tests::priority_boundaries_are_defined ... ok
+test scoring::tests::shared_fixture_scoring_matches_json_contract ... ok
+test similarity::tests::similar_text_has_positive_score ... ok
+test tests::validates_versioned_workspace ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/build/civicgrid-engine/0b7b63fa2710b28d/out/civicgrid_engine-0b7b63fa2710b28d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests civicgrid_engine
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+EXIT_CODE=0

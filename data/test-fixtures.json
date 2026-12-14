@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "fixtureName": "priority-parity-reference-2026-12-14",
+  "referenceTime": "2026-12-14T12:00:00Z",
+  "report": {
+    "id": "CGR-FIXTURE-001",
+    "title": "Blocked drain beside school",
+    "description": "Blocked drain causes waterlogging beside a school footpath",
+    "category": "Drainage problems",
+    "severity": 4,
+    "impact": {"safety": 20, "health": 10, "accessibility": 5, "environment": 5},
+    "affectedPopulation": 500,
+    "ward": "Ward 12",
+    "neighborhood": "Central",
+    "lat": 17.385,
+    "lng": 78.4867,
+    "status": "In Progress",
+    "createdAt": "2026-10-15T12:00:00Z",
+    "recurrenceCount": 2
+  },
+  "expected": {"score": 65, "classification": "High"}
+}

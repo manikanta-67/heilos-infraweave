@@ -1,0 +1,27 @@
+{
+  "name": "heilos-infraweave-frontend",
+  "description": "HEILOS InfraWeave offline-first infrastructure intelligence frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test:core": "npm run compile:core && node --test src/tests/*.test.mjs",
+    "typecheck:core": "tsc --noEmit --strict --target ES2022 --module ESNext --moduleResolution Bundler src/domain/scoring.ts src/domain/classification.ts src/domain/duplicates.ts src/types/index.ts src/services/storage.ts",
+    "typecheck": "tsc --noEmit",
+    "compile:core": "tsc --target ES2022 --module ES2022 --moduleResolution Bundler --strict --outDir .ts-test-build --rootDir src src/domain/scoring.ts src/domain/classification.ts src/domain/duplicates.ts src/types/index.ts"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0"
+  }
+}
